@@ -10,8 +10,8 @@
 <table>
   <tr>
     <td align="center">
-      <a href="https://github.com/sslynn22">
-        <img src="https://github.com/sslynn22.png" width="130px;" alt=""/>
+      <a href="https://github.com/seoinisde">
+        <img src="https://github.com/seoinside.png" width="130px;" alt=""/>
         <br />
         <b>이서인</b>
       </a>
